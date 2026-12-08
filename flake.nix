@@ -2,6 +2,7 @@
   description = "my wallpaper collection";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+  inputs.self.lfs = true;
 
   outputs = { self, nixpkgs, ... }:
     let
